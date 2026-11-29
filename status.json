@@ -3,60 +3,60 @@
   "maintenance": false,
   "title": "ChaiVPN by Edicoral",
   "description": "ЧАЙ СНОВА ЗАВАРЕН! Новый этап начинается!",
-  "configs": 1454,
+  "configs": 1959,
   "black": {
     "source1": {
       "online": true,
       "title": "PizdukVPN ❄️",
-      "configs": 93,
+      "configs": 47,
       "updated": "06.11.2026 06:16 MSK",
-      "checked": "2026-11-28T18:40:50Z",
-      "sha256": "74095c8efcb32a1981ba96271acbf410b6501a41878eb3f7a154658be79b5b8e"
+      "checked": "2026-11-29T00:12:56Z",
+      "sha256": "89d55cb0fbff128293cdcf255984fd58c292a74169428161702fcc8c0a032f4f"
     },
     "source2": {
       "online": true,
       "title": "🌀 CYBERPORTAL WL — Black List",
-      "configs": 361,
-      "updated": "28.11.2026 14:09 MSK",
-      "checked": "2026-11-28T18:40:50Z",
-      "sha256": "b411b5e21b9bee28358a5d487d37792b5cb6c07a1f714e11f527455bb268dc8f"
+      "configs": 363,
+      "updated": "28.11.2026 22:30 MSK",
+      "checked": "2026-11-29T00:12:56Z",
+      "sha256": "69edab877220ff0c4503f82fc8272f07421961590875c23101b3c272f09fedbb"
     }
   },
   "whitelist": {
     "source1": {
       "online": true,
       "title": "🏳️ tg:internetbetterfree 🏳️ WHITE LISTS | CIDR | Mobile-150 (1)",
-      "configs": 41,
+      "configs": 39,
       "updated": "—",
-      "checked": "2026-11-28T18:40:51Z",
-      "sha256": "1ce2646abbd18fcebbd5960f3e30cdd8b199c6adbd1d0d73bf25cd0912756c2a"
+      "checked": "2026-11-29T00:12:59Z",
+      "sha256": "0f3f0342466f1fede22f38dd804e7a7b7ec59475e20d11e277866de1c80e0e17"
     },
     "source2": {
       "online": true,
       "title": "Бункер БС 🤍",
-      "configs": 124,
+      "configs": 129,
       "updated": "—",
-      "checked": "2026-11-28T18:40:51Z",
-      "sha256": "3e74da4a2681eee58d5a645edaac53beb2346771c1ff3fdcfba53993ca0d28db"
+      "checked": "2026-11-29T00:12:59Z",
+      "sha256": "4ea757c1248dcee13f63238d77449eeee60bdecea8fcb0a3067312da6a42c26f"
     }
   },
   "extra_white": {
     "source1": {
       "online": true,
       "title": "bypass-all t.me/rjsxrd",
-      "configs": 598,
-      "updated": "19:33 28/11/2026",
-      "checked": "2026-11-28T18:40:51Z",
-      "sha256": "75a9296003cd3d05cd3a0383be437cf2059677bf06471e19c064e05498fc6d38"
+      "configs": 1144,
+      "updated": "02:22 29/11/2026",
+      "checked": "2026-11-29T00:12:59Z",
+      "sha256": "890f908069d1905328b751242a5c8a4be00676d557ecfa2bcdbb855020ecbb7a"
     },
     "source2": {
       "online": true,
       "title": "🌀 CYBERPORTAL WL — White List",
       "configs": 237,
       "updated": "26.11.2026 14:59 MSK",
-      "checked": "2026-11-28T18:40:51Z",
+      "checked": "2026-11-29T00:12:59Z",
       "sha256": "b5d8698cc7cb4ef6692e7469acb030dae9a7f75fb071f9902134f6244a5e62c8"
     }
   },
-  "updated": "2026-11-28T18:40:54Z"
+  "updated": "2026-11-29T00:13:13Z"
 }

@@ -484,6 +484,6 @@ jobs:
           fi
 
           git commit \
-            -m "Automatic status update"
+            -m "☕ Обновление Статуса Подписок"
 
           git push

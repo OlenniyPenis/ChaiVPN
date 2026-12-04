@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -310,8 +309,8 @@ h1 {
 <div class="source-info" id="black-source2">Загрузка...</div>
 </div>
 
-<button class="button" onclick="copyKey('sub-black.txt', this)">
-☕ СКОПИРОВАТЬ BLACK
+<button class="button" onclick="copyKey('black', this)">
+☕ Скопировать Ключ
 </button>
 </div>
 
@@ -330,8 +329,8 @@ h1 {
 <div class="source-info" id="white-source2">Загрузка...</div>
 </div>
 
-<button class="button" onclick="copyKey('sub-white.txt', this)">
-☕ СКОПИРОВАТЬ WHITE
+<button class="button" onclick="copyKey('white', this)">
+☕ Скопировать Ключ
 </button>
 </div>
 
@@ -355,8 +354,8 @@ h1 {
 БУДЬТЕ ОСТОРОЖНЫ ПРИ ИСПОЛЬЗОВАНИИ.
 </div>
 
-<button class="button" onclick="copyKey('sub-extra-white.txt', this)">
-🔴 СКОПИРОВАТЬ EXTRA-WHITE
+<button class="button" onclick="copyKey('extra-white', this)">
+☕ Скопировать Ключ
 </button>
 </div>
 
@@ -451,7 +450,7 @@ h1 {
 const SECRET_PASSWORD = "5151";
 
 // ВСТАВЬ СВОЮ ССЫЛКУ ВМЕСТО ЭТОГО АДРЕСА
-const SECRET_URL ="Временно не работает";
+const SECRET_URL = "Временно не работает";
 
 const updatedElement = document.getElementById("updated");
 const secretPanel = document.getElementById("secret-panel");
@@ -512,46 +511,43 @@ secretOpen.addEventListener("click", function() {
   ) {
     secretMessage.className = "secret-message error";
     secretMessage.textContent =
-      "⚠️ Если ты увидел данное сообщение то, напиши мне, выдам ключ!";
+      "⚠️ Если ты увидел данное сообщение то, секретный ключ временно не работает!";
     return;
   }
 
   window.open(SECRET_URL, "_blank", "noopener,noreferrer");
 });
 
-/* COPY SUBSCRIPTION */
+/* COPY SUBSCRIPTION LINKS */
 
-async function copyKey(url, button) {
+// Ссылки GitHub Raw
+const subscriptionLinks = {
+  black: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-black.txt",
+
+  white: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-white.txt",
+
+  "extra-white": "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-extra-white.txt"
+};
+
+async function copyKey(type, button) {
   const originalText = button.textContent;
+  const url = subscriptionLinks[type];
+
+  if (!url) {
+    button.textContent = "❌ Ссылка не найдена";
+    return;
+  }
 
   try {
-    button.disabled = true;
-    button.textContent = "⏳ Загрузка...";
-
-    const response = await fetch(url + "?cache=" + Date.now());
-
-    if (!response.ok) {
-      throw new Error("Не удалось загрузить файл");
-    }
-
-    const key = await response.text();
-
-    if (!key.trim()) {
-      throw new Error("Файл пустой");
-    }
-
-    await navigator.clipboard.writeText(key);
-
-    button.textContent = "✅ Ключ скопирован!";
-
+    await navigator.clipboard.writeText(url);
+    button.textContent = "✅ Ссылка скопирована!";
   } catch (error) {
-    console.error(error);
+    console.error("Ошибка копирования:", error);
     button.textContent = "❌ Ошибка копирования";
   }
 
   setTimeout(() => {
     button.textContent = originalText;
-    button.disabled = false;
   }, 2500);
 }
 

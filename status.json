@@ -3,14 +3,14 @@
   "maintenance": false,
   "title": "ChaiVPN by Edicoral",
   "description": "ЧАЙ СНОВА ЗАВАРЕН! Новый этап начинается!",
-  "configs": 1113,
+  "configs": 1108,
   "black": {
     "source1": {
       "online": true,
       "title": "PizdukVPN ❄️",
       "configs": 84,
       "updated": "06.11.2026 06:16 MSK",
-      "checked": "2026-12-04T12:50:23Z",
+      "checked": "2026-12-04T13:14:22Z",
       "sha256": "a2e3fa28d2b00eeefdf037e5059675bb914f66e0e40f35aedd70e8a4880c468e"
     },
     "source2": {
@@ -18,7 +18,7 @@
       "title": "🌀 CYBERPORTAL WL — Black List",
       "configs": 384,
       "updated": "04.12.2026 09:44 MSK",
-      "checked": "2026-12-04T12:50:23Z",
+      "checked": "2026-12-04T13:14:22Z",
       "sha256": "31d393efcd01395c81428d447ab332f9c91231e9de17c2cb6f91f1cd2d0f7a7b"
     }
   },
@@ -28,16 +28,16 @@
       "title": "PizdukVPN БС🏳",
       "configs": 37,
       "updated": "—",
-      "checked": "2026-12-04T12:50:26Z",
+      "checked": "2026-12-04T13:14:23Z",
       "sha256": "538773c758a5d104a05443e51ed5d77bc5dd46fc1c151ea24c2384f1a97e1f2f"
     },
     "source2": {
       "online": true,
       "title": "Бункер БС 🤍",
-      "configs": 78,
+      "configs": 73,
       "updated": "—",
-      "checked": "2026-12-04T12:50:26Z",
-      "sha256": "9da630d8183a91e8351cedd860d4500df7f0495bcfa06c7023cbd59bc94cfa4a"
+      "checked": "2026-12-04T13:14:23Z",
+      "sha256": "0a57ae2df87b69ee6b05e974dc86e275942c5808101bdc33dfcd109b3c30336c"
     }
   },
   "extra_white": {
@@ -46,7 +46,7 @@
       "title": "bypass-all t.me/rjsxrd",
       "configs": 505,
       "updated": "15:23 04/12/2026",
-      "checked": "2026-12-04T12:50:26Z",
+      "checked": "2026-12-04T13:14:23Z",
       "sha256": "1517f4f2c242e9da51f29b5bf086ffdb44d896af7d9bf4bc6402a70f8973448a"
     },
     "source2": {
@@ -54,9 +54,9 @@
       "title": "Europe VPN",
       "configs": 25,
       "updated": "30.11.2026 18:10 MSK",
-      "checked": "2026-12-04T12:50:26Z",
+      "checked": "2026-12-04T13:14:23Z",
       "sha256": "83a5d2098bd360d51245bd2c788559f54a98f17fc17873d5961375ed799065db"
     }
   },
-  "updated": "2026-12-04T12:50:26Z"
+  "updated": "2026-12-04T13:14:23Z"
 }

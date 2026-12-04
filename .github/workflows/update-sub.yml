@@ -200,6 +200,6 @@ jobs:
 
 
           git commit \
-            -m "Automatic text sources update"
+            -m "☕Обновление Подписки"
 
           git push

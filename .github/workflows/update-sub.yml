@@ -21,7 +21,7 @@ jobs:
 
       - name: Download and build subscriptions
         env:
-          BLACK_1: "https://raw.githubusercontent.com/GooseDev72/netherite-parser/refs/heads/main/sub/default"
+          BLACK_1: "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/sub"
           BLACK_2: "https://warp-gen.cyb-portal.org/CP-034"
 
           WHITE_1: "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/wl"

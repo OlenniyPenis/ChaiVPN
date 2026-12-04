@@ -1,4 +1,4 @@
-ChaiVPN — Copyright Notice 
+ChaiVPN — Copyright Notice
 
 Copyright © 2026 ChaiVPN. All rights reserved.
 

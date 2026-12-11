@@ -1,6 +1,6 @@
 ChaiVPN — Copyright Notice
 
-Copyright © 2026 ChaiVPN. All rights reserved.
+Copyright © 2026 Edicoral. All rights reserved.
 
 ChaiVPN is an independent project. All original materials, branding, documentation, and code created specifically for ChaiVPN are protected by applicable copyright laws.
 

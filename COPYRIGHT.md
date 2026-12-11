@@ -18,7 +18,7 @@ This notice does not override the licenses of third-party components included in
 
 ChaiVPN — Уведомление об авторских правах
 
-Copyright © 2026 ChaiVPN. Все права защищены.
+Copyright © 2026 Edicoral. Все права защищены.
 
 ChaiVPN — независимый проект. Все оригинальные материалы, фирменный стиль, документация и программный код, созданные специально для ChaiVPN, защищены применимым законодательством об авторском праве.
 

@@ -3,14 +3,14 @@
   "maintenance": false,
   "title": "ChaiVPN by Edicoral",
   "description": "ЧАЙ СНОВА ЗАВАРЕН! Новый этап начинается!",
-  "configs": 4863,
+  "configs": 4849,
   "black": {
     "source1": {
       "online": true,
       "title": "PizdukVPN ❄️",
       "configs": 82,
       "updated": "06.11.2026 06:16 MSK",
-      "checked": "2026-12-15T14:13:38Z",
+      "checked": "2026-12-15T14:32:43Z",
       "sha256": "d463da1fdb0d4ab3698801dbd741096fd1740029590d0ff5a0bc4b5ed83ae4bb"
     },
     "source2": {
@@ -18,8 +18,8 @@
       "title": "HiddifyCode Premium 🌐",
       "configs": 22,
       "updated": "15.12.2026 06:07 MSK",
-      "checked": "2026-12-15T14:13:38Z",
-      "sha256": "e40a20fd7f4ed8357d1266228b595e15f7908ddb7fabd1f3ed38ecdc77dae269"
+      "checked": "2026-12-15T14:32:43Z",
+      "sha256": "9c22e98e76540d47ef5dd5b3c50717a669ba5f12e4c7a6a827d745990521d0ca"
     }
   },
   "whitelist": {
@@ -28,7 +28,7 @@
       "title": "PizdukVPN БС🏳🎄",
       "configs": 33,
       "updated": "—",
-      "checked": "2026-12-15T14:13:38Z",
+      "checked": "2026-12-15T14:32:43Z",
       "sha256": "2ea7bc25da6461590105252ecbbeb8799d73ead6b78f922c9e85f26bff0136b9"
     },
     "source2": {
@@ -36,7 +36,7 @@
       "title": "Бункер БС 🤍",
       "configs": 75,
       "updated": "—",
-      "checked": "2026-12-15T14:13:38Z",
+      "checked": "2026-12-15T14:32:44Z",
       "sha256": "6083f1aee7fb8a615ac733e935da6a3c6d395e36300b6085acbacf000d81a36e"
     }
   },
@@ -46,17 +46,17 @@
       "title": "bypass-all t.me/rjsxrd",
       "configs": 316,
       "updated": "15:08 15/12/2026",
-      "checked": "2026-12-15T14:13:38Z",
+      "checked": "2026-12-15T14:32:44Z",
       "sha256": "e2802a09ccd75719d33db140c6ff02584411a8d45475fd0fcf0890b83e81da21"
     },
     "source2": {
       "online": true,
       "title": "Europe VPN",
-      "configs": 4335,
+      "configs": 4321,
       "updated": "30.11.2026 18:10 MSK",
-      "checked": "2026-12-15T14:13:38Z",
-      "sha256": "0bfcbb8d45062917aca08244477ed5a1eacaf0bbfff36a9926616bc70294b192"
+      "checked": "2026-12-15T14:32:44Z",
+      "sha256": "aa4b1660cdb34118d285949842c6eee43598d91641d44954713aba537db5860c"
     }
   },
-  "updated": "2026-12-15T14:13:38Z"
+  "updated": "2026-12-15T14:32:44Z"
 }

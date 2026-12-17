@@ -106,7 +106,7 @@ jobs:
           {
             echo "#profile-title: ☕ ChaiVPN-White"
             echo "#profile-update-interval: 30"
-            echo "#announce: Источник может работать не стабильно! GitHub Обновляет ключ сам, вам необходимо просто нажимать на значок обновления ключа чтоб подгрузились другие конфиги"
+            echo "#announce: ☕ Добро пожаловать в ChaiVPN! 💜 ⚠️ Источник может работать нестабильно! ☕ Спасибо, что пользуетесь ChaiVPN! 💜"
             echo
 
             cat white1.txt
@@ -145,9 +145,9 @@ jobs:
           echo "Building sub-extra-white.txt..."
 
           {
-            echo "#profile-title: ☕ ChaiVPN-Extra-White"
+            echo "#profile-title: ☕ ChaiVPN-Extra"
             echo "#profile-update-interval: 30"
-            echo "#announce: Источник может работать не стабильно! GitHub Обновляет ключ сам, вам необходимо просто нажимать на значок обновления ключа чтоб подгрузились другие конфиги"
+            echo "#announce: ☕ Добро пожаловать в ChaiVPN! 💜 ⚠️ Источник может работать нестабильно! ☕ Спасибо, что пользуетесь ChaiVPN! 💜"
             echo
 
             cat extra-white1.txt

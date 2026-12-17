@@ -10,7 +10,7 @@
       "title": "PizdukVPN ❄️",
       "configs": 94,
       "updated": "06.11.2026 06:16 MSK",
-      "checked": "2026-12-17T15:09:05Z",
+      "checked": "2026-12-17T15:37:26Z",
       "sha256": "effce7a6f10b120be67824744512767e36032b508b639f9bb6b08e9043adee7a"
     },
     "source2": {
@@ -18,8 +18,8 @@
       "title": "HiddifyCode Premium 🌐",
       "configs": 22,
       "updated": "15.12.2026 06:07 MSK",
-      "checked": "2026-12-17T15:09:05Z",
-      "sha256": "de7b6ef374c5eb0ca6782f14e641fc40cd60dcd7077b08279527b3daf54c9379"
+      "checked": "2026-12-17T15:37:26Z",
+      "sha256": "0d7bc90dcac6076c17ef2b3a15b2d9764424d1085f2b791ff90bbf9f69cda15b"
     }
   },
   "whitelist": {
@@ -28,7 +28,7 @@
       "title": "PizdukVPN БС🏳🎄",
       "configs": 33,
       "updated": "—",
-      "checked": "2026-12-17T15:09:05Z",
+      "checked": "2026-12-17T15:37:26Z",
       "sha256": "c04ad770868e8b4377524f16df912e19b71c410220abf3b9b6d404f7f4815dc7"
     },
     "source2": {
@@ -36,7 +36,7 @@
       "title": "Бункер БС 🤍",
       "configs": 66,
       "updated": "—",
-      "checked": "2026-12-17T15:09:05Z",
+      "checked": "2026-12-17T15:37:26Z",
       "sha256": "4f4559ead11d1bd5a000b34e53cbf361d8831e316ce3845359ef36815bdadd3f"
     }
   },
@@ -46,7 +46,7 @@
       "title": "bypass-all t.me/rjsxrd",
       "configs": 592,
       "updated": "18:06 17/12/2026",
-      "checked": "2026-12-17T15:09:05Z",
+      "checked": "2026-12-17T15:37:26Z",
       "sha256": "bc17c983ba70a4fd5397e01ef12a6c9fb6ea5e899731d73d59fae78223a209ff"
     },
     "source2": {
@@ -54,9 +54,9 @@
       "title": "Europe VPN",
       "configs": 4252,
       "updated": "30.11.2026 18:10 MSK",
-      "checked": "2026-12-17T15:09:05Z",
+      "checked": "2026-12-17T15:37:26Z",
       "sha256": "f0a27088d6403442f55f62a94bcefb8cee38123982beb052235189de35f8ff72"
     }
   },
-  "updated": "2026-12-17T15:09:06Z"
+  "updated": "2026-12-17T15:37:27Z"
 }

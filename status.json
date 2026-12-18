@@ -3,14 +3,14 @@
   "maintenance": false,
   "title": "ChaiVPN by Edicoral",
   "description": "ЧАЙ СНОВА ЗАВАРЕН! Новый этап начинается!",
-  "configs": 5006,
+  "configs": 5015,
   "black": {
     "source1": {
       "online": true,
       "title": "PizdukVPN ❄️",
       "configs": 83,
       "updated": "06.11.2026 06:16 MSK",
-      "checked": "2026-12-18T15:41:41Z",
+      "checked": "2026-12-18T16:26:41Z",
       "sha256": "bf1a7a4c4cb5001122bcfaf8febcfaae0d3db541bdf6f050cbaf493bad884245"
     },
     "source2": {
@@ -18,8 +18,8 @@
       "title": "HiddifyCode Premium 🌐",
       "configs": 22,
       "updated": "15.12.2026 06:07 MSK",
-      "checked": "2026-12-18T15:41:41Z",
-      "sha256": "b4ad897d03f4546652170c6b8a7ad62d45ac087ded8afc577d2505c3a472eecf"
+      "checked": "2026-12-18T16:26:42Z",
+      "sha256": "f368c8d93518fbad23adc75b7f1a34a0d58e174a3b80a107b16e8eff1050a3da"
     }
   },
   "whitelist": {
@@ -28,16 +28,16 @@
       "title": "PizdukVPN БС🏳🎄",
       "configs": 33,
       "updated": "—",
-      "checked": "2026-12-18T15:41:42Z",
+      "checked": "2026-12-18T16:26:42Z",
       "sha256": "cd1488934ebd358caf6dbba09be466772805583732675cc1f915151b9ce60e17"
     },
     "source2": {
       "online": true,
       "title": "Бункер БС 🤍",
-      "configs": 57,
+      "configs": 66,
       "updated": "—",
-      "checked": "2026-12-18T15:41:42Z",
-      "sha256": "57ac8ad64df8b535cfa02083b1efe78d38305729b1bfa7d8eb3a6abbdc9efcec"
+      "checked": "2026-12-18T16:26:42Z",
+      "sha256": "df7c4a264ea25830e71c0a9d1bfb7285b18651ea9a1c13b5829dc94f25426c6c"
     }
   },
   "extra_white": {
@@ -46,7 +46,7 @@
       "title": "bypass-all t.me/rjsxrd",
       "configs": 620,
       "updated": "18:20 18/12/2026",
-      "checked": "2026-12-18T15:41:42Z",
+      "checked": "2026-12-18T16:26:42Z",
       "sha256": "710c5b6d83484eec22efa376a6bd160a18ae61cc59b13f195916b3182cd2aa86"
     },
     "source2": {
@@ -54,9 +54,9 @@
       "title": "Europe VPN",
       "configs": 4191,
       "updated": "30.11.2026 18:10 MSK",
-      "checked": "2026-12-18T15:41:42Z",
+      "checked": "2026-12-18T16:26:42Z",
       "sha256": "26fd6f8e1d9f5530aaeaa46603fdfd5b5aacf22b911969c30d23d49cc3065435"
     }
   },
-  "updated": "2026-12-18T15:41:42Z"
+  "updated": "2026-12-18T16:26:42Z"
 }

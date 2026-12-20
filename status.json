@@ -3,14 +3,14 @@
   "maintenance": false,
   "title": "ChaiVPN by Edicoral",
   "description": "ЧАЙ СНОВА ЗАВАРЕН! Новый этап начинается!",
-  "configs": 5030,
+  "configs": 5026,
   "black": {
     "source1": {
       "online": true,
       "title": "PizdukVPN ❄️",
       "configs": 101,
       "updated": "06.11.2026 06:16 MSK",
-      "checked": "2026-12-19T22:46:25Z",
+      "checked": "2026-12-20T01:40:11Z",
       "sha256": "50a6e0a27cef6f6cfeafcd47363da8801575a5e49dd6bd36432f265da336a28f"
     },
     "source2": {
@@ -18,45 +18,45 @@
       "title": "HiddifyCode Premium 🌐",
       "configs": 22,
       "updated": "15.12.2026 06:07 MSK",
-      "checked": "2026-12-19T22:46:25Z",
-      "sha256": "8c9a1e89f39b695d7a13acfcf40d3e22c2c62250e5ffe628d761d392aab2003b"
+      "checked": "2026-12-20T01:40:11Z",
+      "sha256": "2cf3b80106ecf13a7a9ecf34313b23661d483de5c9a52d6eb4cfba258068a932"
     }
   },
   "whitelist": {
     "source1": {
       "online": true,
       "title": "PizdukVPN БС🏳🎄",
-      "configs": 26,
+      "configs": 33,
       "updated": "—",
-      "checked": "2026-12-19T22:46:25Z",
-      "sha256": "1cd27c78e4c173e0e57c78936b4146be9dd2773c6c3212360d560c231cf5bba2"
+      "checked": "2026-12-20T01:40:11Z",
+      "sha256": "d14f9efab2584af96478802caff92e2e8df1af0aa0a873da9c45e0367dfbf62a"
     },
     "source2": {
       "online": true,
       "title": "Бункер БС 🤍",
-      "configs": 62,
+      "configs": 64,
       "updated": "—",
-      "checked": "2026-12-19T22:46:25Z",
-      "sha256": "f42d1d5375ffa4d606e0a235088da98bec5a1ee9ebd28eebeb8ec6200fb75e46"
+      "checked": "2026-12-20T01:40:12Z",
+      "sha256": "92a95f2b9f8c0375b151ab61f63353a1b61cd97b36e655d5b4ac7f76517a8a63"
     }
   },
   "extra_white": {
     "source1": {
       "online": true,
       "title": "bypass-all t.me/rjsxrd",
-      "configs": 645,
-      "updated": "23:58 19/12/2026",
-      "checked": "2026-12-19T22:46:25Z",
-      "sha256": "4840924b0a8d1523ec15cfb1ca004b93e18b6aebad2885e5d68dcd7f0ec4ab39"
+      "configs": 635,
+      "updated": "02:23 20/12/2026",
+      "checked": "2026-12-20T01:40:12Z",
+      "sha256": "7d26de453d75e2a6b99ee42074232e3df71dd94d1ca086da4f0a8e792a05a2ce"
     },
     "source2": {
       "online": true,
       "title": "Europe VPN",
-      "configs": 4174,
+      "configs": 4171,
       "updated": "30.11.2026 18:10 MSK",
-      "checked": "2026-12-19T22:46:25Z",
-      "sha256": "61cde8c3e32cdfce311168556f95b3512d853a6103ac99b18e7b1f6334a609cf"
+      "checked": "2026-12-20T01:40:12Z",
+      "sha256": "d0941ae2c5d2516d18e1dd2081ed1d616aa00372b7a560b8e262c164eb5af35b"
     }
   },
-  "updated": "2026-12-19T22:46:26Z"
+  "updated": "2026-12-20T01:40:12Z"
 }

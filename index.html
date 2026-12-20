@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -6,13 +7,13 @@
   <meta name="theme-color" content="#0b0a0f">
   <meta name="description" content="ChaiVPN by Edicoral — твой чай, твой VPN. Подписки и конфигурации ChaiVPN.">
   <title>ChaiVPN by Edicoral</title>
+
   <style>
     :root {
       color-scheme: dark;
       --bg: #0b0a0f;
       --surface: #14111b;
       --surface-2: #1d1826;
-      --surface-3: #251d31;
       --border: rgba(190, 145, 255, .16);
       --text: #f7f3fc;
       --muted: #aaa1b7;
@@ -32,7 +33,8 @@
       min-height: 100vh;
       padding: 28px 18px 36px;
       color: var(--text);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
       background:
         radial-gradient(ellipse at 50% -18%, rgba(139, 76, 202, .22), transparent 48%),
         radial-gradient(ellipse at 100% 55%, rgba(94, 49, 135, .10), transparent 38%),
@@ -88,18 +90,22 @@
     }
 
     .hero::after {
-      content: "☕";
+      content: "♥";
       position: absolute;
       right: clamp(18px, 7vw, 70px);
       top: 50%;
       transform: translateY(-50%) rotate(-12deg);
       font-size: clamp(76px, 15vw, 150px);
+      color: var(--purple-bright);
       opacity: .075;
       pointer-events: none;
-      filter: grayscale(1);
     }
 
-    .hero-content { position: relative; z-index: 1; max-width: 620px; }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 620px;
+    }
 
     .eyebrow {
       margin: 0 0 15px;
@@ -118,7 +124,11 @@
       font-weight: 850;
     }
 
-    h1 span { display: block; color: var(--purple-bright); margin-top: 8px; }
+    h1 span {
+      display: block;
+      color: var(--purple-bright);
+      margin-top: 8px;
+    }
 
     .hero-description {
       max-width: 480px;
@@ -150,11 +160,20 @@
       font-size: 14px;
       font-weight: 700;
       cursor: pointer;
-      transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+      transition: transform .2s ease, background .2s ease,
+        border-color .2s ease, box-shadow .2s ease;
     }
 
-    .button:hover { transform: translateY(-2px); border-color: rgba(190,145,255,.42); background: rgba(255,255,255,.07); }
-    .button:focus-visible { outline: 2px solid var(--purple-bright); outline-offset: 3px; }
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: rgba(190,145,255,.42);
+      background: rgba(255,255,255,.07);
+    }
+
+    .button:focus-visible {
+      outline: 2px solid var(--purple-bright);
+      outline-offset: 3px;
+    }
 
     .button-primary {
       border-color: transparent;
@@ -163,7 +182,9 @@
       box-shadow: 0 8px 26px rgba(142, 76, 202, .22);
     }
 
-    .button-primary:hover { background: linear-gradient(135deg, #b477ed, #8750c5); }
+    .button-primary:hover {
+      background: linear-gradient(135deg, #b477ed, #8750c5);
+    }
 
     .section { margin-top: 54px; }
 
@@ -202,18 +223,25 @@
       overflow: hidden;
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 65%), var(--surface);
-      transition: transform .22s ease, border-color .22s ease, background .22s ease;
+      background:
+        linear-gradient(145deg, rgba(255,255,255,.035), transparent 65%),
+        var(--surface);
+      transition: transform .22s ease, border-color .22s ease,
+        background .22s ease;
     }
 
     .subscription:hover {
       transform: translateY(-4px);
       border-color: rgba(190,145,255,.42);
-      background: linear-gradient(145deg, rgba(166,107,234,.12), transparent 70%), var(--surface);
+      background:
+        linear-gradient(145deg, rgba(166,107,234,.12), transparent 70%),
+        var(--surface);
     }
 
     .subscription.pulse {
-      background: linear-gradient(145deg, rgba(166,107,234,.17), transparent 75%), var(--surface);
+      background:
+        linear-gradient(145deg, rgba(166,107,234,.17), transparent 75%),
+        var(--surface);
       border-color: rgba(190,145,255,.30);
     }
 
@@ -239,6 +267,12 @@
       color: var(--purple-bright);
       background: rgba(166,107,234,.13);
       font-size: 17px;
+    }
+
+    .subscription-mark.heart {
+      color: #c084fc;
+      font-size: 21px;
+      text-shadow: 0 0 14px rgba(192,132,252,.35);
     }
 
     .subscription p {
@@ -303,9 +337,17 @@
     }
 
     .status-pill.online { color: var(--green); }
-    .status-pill.online .status-dot { background: var(--green); box-shadow: 0 0 12px rgba(131,224,161,.55); }
+
+    .status-pill.online .status-dot {
+      background: var(--green);
+      box-shadow: 0 0 12px rgba(131,224,161,.55);
+    }
+
     .status-pill.offline { color: var(--red); }
-    .status-pill.offline .status-dot { background: var(--red); }
+
+    .status-pill.offline .status-dot {
+      background: var(--red);
+    }
 
     .status-stats {
       display: grid;
@@ -320,8 +362,17 @@
       background: var(--surface-2);
     }
 
-    .stat-label { color: var(--muted); font-size: 11px; }
-    .stat-value { margin-top: 6px; font-size: 25px; font-weight: 800; letter-spacing: -.04em; }
+    .stat-label {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .stat-value {
+      margin-top: 6px;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+    }
 
     .sources {
       display: grid;
@@ -337,17 +388,20 @@
       background: rgba(255,255,255,.018);
     }
 
-    .source-name { font-size: 12px; font-weight: 750; }
-    .source-detail { margin-top: 6px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+    .source-name {
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .source-detail {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
     .source-good { color: var(--green); }
     .source-bad { color: var(--red); }
-
-    .updated {
-      margin: 14px 0 0;
-      color: #81788c;
-      font-size: 11px;
-      text-align: right;
-    }
 
     .footer {
       display: flex;
@@ -360,11 +414,31 @@
       border-top: 1px solid rgba(190,145,255,.12);
     }
 
-    .footer-brand { font-size: 14px; font-weight: 750; }
-    .footer-tagline { margin-top: 5px; color: var(--muted); font-size: 11px; }
-    .footer-link { color: var(--purple-bright); font-size: 12px; font-weight: 700; text-decoration: none; }
+    .footer-brand {
+      font-size: 14px;
+      font-weight: 750;
+    }
+
+    .footer-tagline {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .footer-link {
+      color: var(--purple-bright);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
     .footer-link:hover { text-decoration: underline; }
-    .copyright { width: 100%; color: #71697b; font-size: 11px; }
+
+    .copyright {
+      width: 100%;
+      color: #71697b;
+      font-size: 11px;
+    }
 
     .toast {
       position: fixed;
@@ -384,14 +458,22 @@
       transition: opacity .2s ease, transform .2s ease;
     }
 
-    .toast.visible { opacity: 1; transform: translate(-50%, 0); }
+    .toast.visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
 
     @media (max-width: 600px) {
       body { padding: 20px 13px 28px; }
       .topbar { margin-bottom: 27px; }
       .brand { gap: 6px; }
       .hero { border-radius: 23px; }
-      .hero::after { right: 12px; top: 20px; transform: none; font-size: 72px; }
+      .hero::after {
+        right: 12px;
+        top: 20px;
+        transform: none;
+        font-size: 72px;
+      }
       .hero-actions { flex-direction: column; }
       .hero-actions .button { width: 100%; }
       .section { margin-top: 40px; }
@@ -403,12 +485,17 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
     }
   </style>
 </head>
+
 <body>
   <main class="page">
+
     <header class="topbar">
       <div class="brand" aria-label="ChaiVPN by Edicoral">
         <span class="brand-name">☕ ChaiVPN</span>
@@ -419,13 +506,27 @@
     <section class="hero">
       <div class="hero-content">
         <p class="eyebrow">ChaiVPN</p>
-        <h1>Твой чай.<span>Твой VPN.</span></h1>
+
+        <h1>
+          Твой чай.
+          <span>Твой VPN.</span>
+        </h1>
+
         <p class="hero-description">
           Подписки и конфигурации ChaiVPN — всё необходимое для подключения в одном месте.
         </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#subscriptions">Подписки <span aria-hidden="true">&nbsp;→</span></a>
-          <a class="button" href="https://github.com/OlenniyPenis/ChaiVPN" target="_blank" rel="noopener noreferrer">
+          <a class="button button-primary" href="#subscriptions">
+            Подписки <span aria-hidden="true">&nbsp;→</span>
+          </a>
+
+          <a
+            class="button"
+            href="https://github.com/OlenniyPenis/ChaiVPN"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             О проекте <span aria-hidden="true">&nbsp;↗</span>
           </a>
         </div>
@@ -441,13 +542,16 @@
       </div>
 
       <div class="subscription-grid">
+
         <article class="subscription">
           <div class="subscription-top">
             <h3>BLACK</h3>
             <span class="subscription-mark" aria-hidden="true">●</span>
           </div>
           <p>Подписка ChaiVPN</p>
-          <button class="button copy-button" type="button" data-subscription="black">Скопировать ссылку</button>
+          <button class="button copy-button" type="button" data-subscription="black">
+            Скопировать ссылку
+          </button>
         </article>
 
         <article class="subscription">
@@ -456,7 +560,9 @@
             <span class="subscription-mark" aria-hidden="true">○</span>
           </div>
           <p>Подписка ChaiVPN</p>
-          <button class="button copy-button" type="button" data-subscription="white">Скопировать ссылку</button>
+          <button class="button copy-button" type="button" data-subscription="white">
+            Скопировать ссылку
+          </button>
         </article>
 
         <article class="subscription">
@@ -465,17 +571,25 @@
             <span class="subscription-mark" aria-hidden="true">✦</span>
           </div>
           <p>Подписка ChaiVPN</p>
-          <button class="button copy-button" type="button" data-subscription="extra">Скопировать ссылку</button>
+          <button class="button copy-button" type="button" data-subscription="extra">
+            Скопировать ссылку
+          </button>
         </article>
 
         <article class="subscription pulse">
           <div class="subscription-top">
             <h3>PULSE</h3>
-            <span class="subscription-mark" aria-hidden="true">☕</span>
+            <span class="subscription-mark heart" aria-hidden="true">♥</span>
           </div>
-          <p>Объединённая подписка</p>
-          <button class="button copy-button" type="button" data-subscription="pulse">Скопировать ссылку</button>
+          <p>
+            Парсер подписок на Cloudflare Workers.
+            Собирает и обрабатывает подходящие источники для удобного подключения.
+          </p>
+          <button class="button copy-button" type="button" data-subscription="pulse">
+            Скопировать ссылку
+          </button>
         </article>
+
       </div>
     </section>
 
@@ -490,6 +604,7 @@
       <div class="status-panel">
         <div class="status-top">
           <h3 class="status-title">Мониторинг источников</h3>
+
           <div class="status-pill" id="status-pill">
             <span class="status-dot"></span>
             <span id="status-text">Проверка состояния</span>
@@ -501,22 +616,39 @@
             <div class="stat-label">ВСЕГО КОНФИГУРАЦИЙ</div>
             <div class="stat-value" id="total">—</div>
           </div>
+
           <div class="stat">
-            <div class="stat-label">ПОСЛЕДНЯЯ ПРОВЕРКА</div>
+            <div class="stat-label">ПОСЛЕДНЯЯ ПРОВЕРКА · МСК</div>
             <div class="stat-value" id="last-check" style="font-size:17px">—</div>
           </div>
         </div>
 
         <div class="sources" id="sources">
-          <div class="source-item"><div class="source-name">BLACK · Источник 1</div><div class="source-detail">Загрузка...</div></div>
-          <div class="source-item"><div class="source-name">BLACK · Источник 2</div><div class="source-detail">Загрузка...</div></div>
-          <div class="source-item"><div class="source-name">WHITE · Источник 1</div><div class="source-detail">Загрузка...</div></div>
-          <div class="source-item"><div class="source-name">WHITE · Источник 2</div><div class="source-detail">Загрузка...</div></div>
-          <div class="source-item"><div class="source-name">EXTRA · Источник 1</div><div class="source-detail">Загрузка...</div></div>
-          <div class="source-item"><div class="source-name">EXTRA · Источник 2</div><div class="source-detail">Загрузка...</div></div>
+          <div class="source-item">
+            <div class="source-name">BLACK · Источник 1</div>
+            <div class="source-detail">Загрузка...</div>
+          </div>
+          <div class="source-item">
+            <div class="source-name">BLACK · Источник 2</div>
+            <div class="source-detail">Загрузка...</div>
+          </div>
+          <div class="source-item">
+            <div class="source-name">WHITE · Источник 1</div>
+            <div class="source-detail">Загрузка...</div>
+          </div>
+          <div class="source-item">
+            <div class="source-name">WHITE · Источник 2</div>
+            <div class="source-detail">Загрузка...</div>
+          </div>
+          <div class="source-item">
+            <div class="source-name">EXTRA · Источник 1</div>
+            <div class="source-detail">Загрузка...</div>
+          </div>
+          <div class="source-item">
+            <div class="source-name">EXTRA · Источник 2</div>
+            <div class="source-detail">Загрузка...</div>
+          </div>
         </div>
-
-        <p class="updated" id="updated">Данные обновляются автоматически</p>
       </div>
     </section>
 
@@ -525,17 +657,27 @@
         <div class="footer-brand">☕ ChaiVPN by Edicoral</div>
         <div class="footer-tagline">Твой чай. Твой VPN.</div>
       </div>
-      <a class="footer-link" href="https://github.com/OlenniyPenis/ChaiVPN" target="_blank" rel="noopener noreferrer">
+
+      <a
+        class="footer-link"
+        href="https://github.com/OlenniyPenis/ChaiVPN"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         GitHub ↗
       </a>
-      <div class="copyright">© <span id="year"></span> ChaiVPN. Все права защищены.</div>
+
+      <div class="copyright">
+        © <span id="year"></span> Edicoral. Все права защищены.
+      </div>
     </footer>
+
   </main>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    // Ссылки на подписки. Для EXTRA используется прежний файл sub-extra-white.txt.
+    // Ссылки на подписки.
     const subscriptionLinks = {
       black: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-black.txt",
       white: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-white.txt",
@@ -549,12 +691,17 @@
     function showToast(message) {
       toast.textContent = message;
       toast.classList.add("visible");
+
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove("visible"), 2300);
+
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("visible");
+      }, 2300);
     }
 
     async function copySubscription(type, button) {
       const url = subscriptionLinks[type];
+
       if (!url) {
         showToast("Ссылка не найдена");
         return;
@@ -562,27 +709,34 @@
 
       try {
         await navigator.clipboard.writeText(url);
+
         button.classList.add("copied");
         button.textContent = "Ссылка скопирована ✓";
         showToast("Ссылка скопирована");
+
       } catch (error) {
-        // Резервный способ для браузеров без Clipboard API.
         try {
           const field = document.createElement("textarea");
+
           field.value = url;
           field.setAttribute("readonly", "");
           field.style.position = "fixed";
           field.style.opacity = "0";
+
           document.body.appendChild(field);
           field.select();
+
           const copied = document.execCommand("copy");
           field.remove();
 
-          if (!copied) throw new Error("Clipboard unavailable");
+          if (!copied) {
+            throw new Error("Clipboard unavailable");
+          }
 
           button.classList.add("copied");
           button.textContent = "Ссылка скопирована ✓";
           showToast("Ссылка скопирована");
+
         } catch (fallbackError) {
           showToast("Не удалось скопировать ссылку");
           console.error(fallbackError);
@@ -596,8 +750,34 @@
     }
 
     document.querySelectorAll("[data-subscription]").forEach(button => {
-      button.addEventListener("click", () => copySubscription(button.dataset.subscription, button));
+      button.addEventListener("click", () => {
+        copySubscription(button.dataset.subscription, button);
+      });
     });
+
+    // Перевод времени из UTC в московский часовой пояс.
+    function formatMoscowTime(value) {
+      if (!value) return "—";
+
+      const date = new Date(value);
+
+      if (Number.isNaN(date.getTime())) {
+        return value;
+      }
+
+      const formatted = new Intl.DateTimeFormat("ru-RU", {
+        timeZone: "Europe/Moscow",
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hourCycle: "h23"
+      }).format(date);
+
+      return formatted + " МСК";
+    }
 
     function renderSource(name, source) {
       const wrapper = document.createElement("div");
@@ -613,17 +793,28 @@
       if (!source) {
         detail.textContent = "Нет данных";
         detail.classList.add("source-bad");
+
       } else {
         const online = source.online === true;
+
         const status = document.createElement("span");
         status.className = online ? "source-good" : "source-bad";
-        status.textContent = online ? "● Источник работает" : "● Источник недоступен";
+        status.textContent = online
+          ? "● Источник работает"
+          : "● Источник недоступен";
 
         detail.appendChild(status);
         detail.appendChild(document.createElement("br"));
-        detail.appendChild(document.createTextNode("Конфигов: " + (source.configs ?? "—")));
+
+        detail.appendChild(
+          document.createTextNode("Конфигов: " + (source.configs ?? "—"))
+        );
+
         detail.appendChild(document.createElement("br"));
-        detail.appendChild(document.createTextNode("Обновление: " + (source.updated || "—")));
+
+        detail.appendChild(
+          document.createTextNode("Обновление: " + (source.updated || "—"))
+        );
       }
 
       wrapper.append(title, detail);
@@ -636,22 +827,33 @@
       const sources = document.getElementById("sources");
 
       try {
-        const response = await fetch("status.json?cache=" + Date.now(), { cache: "no-store" });
-        if (!response.ok) throw new Error("status.json unavailable");
+        const response = await fetch(
+          "status.json?cache=" + Date.now(),
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("status.json unavailable");
+        }
 
         const data = await response.json();
 
-        document.getElementById("total").textContent = data.configs ?? "—";
-        document.getElementById("last-check").textContent = data.updated || "—";
+        document.getElementById("total").textContent =
+          data.configs ?? "—";
+
+        document.getElementById("last-check").textContent =
+          formatMoscowTime(data.updated);
 
         pill.classList.remove("online", "offline");
 
         if (data.maintenance) {
           pill.classList.add("offline");
           statusText.textContent = "ТЕХНИЧЕСКИЕ РАБОТЫ";
+
         } else if (data.online) {
           pill.classList.add("online");
           statusText.textContent = "СИСТЕМА РАБОТАЕТ";
+
         } else {
           pill.classList.add("offline");
           statusText.textContent = "ЕСТЬ ПРОБЛЕМЫ";
@@ -666,20 +868,22 @@
           renderSource("EXTRA · Источник 2", data.extra_white?.source2)
         );
 
-        document.getElementById("updated").textContent =
-          "Последняя проверка: " + (data.updated || "—");
       } catch (error) {
         pill.classList.remove("online");
         pill.classList.add("offline");
+
         statusText.textContent = "СТАТУС НЕДОСТУПЕН";
+
         document.getElementById("total").textContent = "—";
         document.getElementById("last-check").textContent = "—";
-        document.getElementById("updated").textContent = "Не удалось загрузить status.json";
+
         console.error("Ошибка загрузки статуса:", error);
       }
     }
 
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
     loadStatus();
     setInterval(loadStatus, 60000);
   </script>

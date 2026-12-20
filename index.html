@@ -1,641 +1,687 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0a0f">
+  <meta name="description" content="ChaiVPN by Edicoral — твой чай, твой VPN. Подписки и конфигурации ChaiVPN.">
+  <title>ChaiVPN by Edicoral</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0a0f;
+      --surface: #14111b;
+      --surface-2: #1d1826;
+      --surface-3: #251d31;
+      --border: rgba(190, 145, 255, .16);
+      --text: #f7f3fc;
+      --muted: #aaa1b7;
+      --purple: #a66bea;
+      --purple-bright: #bd8cff;
+      --green: #83e0a1;
+      --red: #ff8585;
+      --radius: 22px;
+    }
 
-<title>ChaiVPN By Edicoral</title>
+    * { box-sizing: border-box; }
 
-<style>
-* {
-  box-sizing: border-box;
-}
+    html { scroll-behavior: smooth; }
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  font-family: Arial, sans-serif;
-  background: #0b0d10;
-  color: #f1f1f1;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 18px 36px;
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 50% -18%, rgba(139, 76, 202, .22), transparent 48%),
+        radial-gradient(ellipse at 100% 55%, rgba(94, 49, 135, .10), transparent 38%),
+        var(--bg);
+    }
 
-.container {
-  width: 100%;
-  max-width: 700px;
-}
+    a { color: inherit; }
 
-.card {
-  background: #15181d;
-  border: 1px solid #292e36;
-  border-radius: 20px;
-  padding: 28px;
-  box-shadow: 0 15px 50px rgba(0,0,0,.35);
-}
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+    }
 
-.header {
-  text-align: center;
-}
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 4px 0 42px;
+    }
 
-h1 {
-  margin: 0;
-  font-size: 30px;
-}
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 9px;
+      max-width: 100%;
+      white-space: nowrap;
+      letter-spacing: -.055em;
+    }
 
-.subtitle {
-  color: #9299a5;
-  margin-top: 8px;
-  margin-bottom: 25px;
-}
+    .brand-name {
+      font-size: clamp(24px, 5vw, 34px);
+      font-weight: 800;
+    }
 
-.status {
-  padding: 14px;
-  border-radius: 12px;
-  font-weight: bold;
-  margin-bottom: 20px;
-  text-align: center;
-}
+    .brand-by {
+      color: var(--purple-bright);
+      font-size: clamp(12px, 2.6vw, 15px);
+      font-weight: 650;
+      letter-spacing: -.015em;
+    }
 
-.status.online {
-  background: #102417;
-  color: #6cff91;
-}
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(30px, 7vw, 62px) clamp(22px, 6vw, 56px);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      background:
+        linear-gradient(135deg, rgba(164, 104, 225, .13), transparent 58%),
+        linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,.008)),
+        var(--surface);
+      box-shadow: 0 24px 80px rgba(0,0,0,.32);
+    }
 
-.status.offline {
-  background: #281616;
-  color: #ff7777;
-}
+    .hero::after {
+      content: "☕";
+      position: absolute;
+      right: clamp(18px, 7vw, 70px);
+      top: 50%;
+      transform: translateY(-50%) rotate(-12deg);
+      font-size: clamp(76px, 15vw, 150px);
+      opacity: .075;
+      pointer-events: none;
+      filter: grayscale(1);
+    }
 
-.total {
-  background: #1c2027;
-  border-radius: 14px;
-  padding: 20px;
-  text-align: center;
-  margin-bottom: 20px;
-}
+    .hero-content { position: relative; z-index: 1; max-width: 620px; }
 
-.total-label {
-  color: #9299a5;
-  font-size: 14px;
-}
+    .eyebrow {
+      margin: 0 0 15px;
+      color: var(--purple-bright);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
 
-.total-value {
-  font-size: 36px;
-  font-weight: bold;
-  margin-top: 6px;
-}
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 8vw, 68px);
+      line-height: .99;
+      letter-spacing: -.065em;
+      font-weight: 850;
+    }
 
-.group {
-  background: #1c2027;
-  border-radius: 16px;
-  padding: 18px;
-  margin-top: 15px;
-}
+    h1 span { display: block; color: var(--purple-bright); margin-top: 8px; }
 
-.group-title {
-  font-size: 20px;
-  font-weight: bold;
-  margin-bottom: 12px;
-}
+    .hero-description {
+      max-width: 480px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: clamp(14px, 2.4vw, 16px);
+      line-height: 1.7;
+    }
 
-.source {
-  background: #242932;
-  border-radius: 12px;
-  padding: 15px;
-  margin-top: 10px;
-}
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-top: 29px;
+    }
 
-.source-title {
-  font-weight: bold;
-  font-size: 16px;
-}
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      color: var(--text);
+      background: rgba(255,255,255,.035);
+      text-decoration: none;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
 
-.source-info {
-  color: #9299a5;
-  margin-top: 7px;
-  font-size: 14px;
-  line-height: 1.7;
-}
+    .button:hover { transform: translateY(-2px); border-color: rgba(190,145,255,.42); background: rgba(255,255,255,.07); }
+    .button:focus-visible { outline: 2px solid var(--purple-bright); outline-offset: 3px; }
 
-.warning {
-  background: #2b1414;
-  border: 1px solid #6b2929;
-  border-radius: 12px;
-  padding: 14px;
-  margin-top: 12px;
-  text-align: center;
-  color: #ff7777;
-  font-size: 14px;
-  font-weight: bold;
-  line-height: 1.5;
-}
+    .button-primary {
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, #a45ce0, #7540b4);
+      box-shadow: 0 8px 26px rgba(142, 76, 202, .22);
+    }
 
-.button {
-  display: block;
-  width: 100%;
-  text-align: center;
-  text-decoration: none;
-  background: #242932;
-  color: white;
-  padding: 15px;
-  border: none;
-  border-radius: 12px;
-  margin-top: 12px;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: background 0.2s ease;
-}
+    .button-primary:hover { background: linear-gradient(135deg, #b477ed, #8750c5); }
 
-.button:hover {
-  background: #303641;
-}
+    .section { margin-top: 54px; }
 
-.button:disabled {
-  opacity: 0.7;
-  cursor: wait;
-}
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 19px;
+    }
 
-.footer {
-  text-align: center;
-  color: #626a76;
-  margin-top: 20px;
-  font-size: 13px;
-  cursor: pointer;
-  user-select: none;
-}
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(23px, 4vw, 30px);
+      letter-spacing: -.045em;
+    }
 
-.footer:hover {
-  color: #9299a5;
-}
+    .section-heading p {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
 
-/* SECRET PANEL */
+    .subscription-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
 
-.secret-panel {
-  display: none;
-  background: #1c2027;
-  border: 1px solid #292e36;
-  border-radius: 16px;
-  padding: 18px;
-  margin-top: 14px;
-}
+    .subscription {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-height: 190px;
+      padding: 23px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 65%), var(--surface);
+      transition: transform .22s ease, border-color .22s ease, background .22s ease;
+    }
 
-.secret-panel.visible {
-  display: block;
-}
+    .subscription:hover {
+      transform: translateY(-4px);
+      border-color: rgba(190,145,255,.42);
+      background: linear-gradient(145deg, rgba(166,107,234,.12), transparent 70%), var(--surface);
+    }
 
-.secret-title {
-  text-align: center;
-  font-size: 18px;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
+    .subscription.pulse {
+      background: linear-gradient(145deg, rgba(166,107,234,.17), transparent 75%), var(--surface);
+      border-color: rgba(190,145,255,.30);
+    }
 
-.secret-description {
-  text-align: center;
-  color: #9299a5;
-  font-size: 13px;
-  line-height: 1.5;
-  margin-bottom: 14px;
-}
+    .subscription-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
 
-.secret-input {
-  display: block;
-  width: 100%;
-  padding: 14px;
-  border-radius: 10px;
-  border: 1px solid #363d48;
-  background: #0b0d10;
-  color: #f1f1f1;
-  font-size: 16px;
-  outline: none;
-}
+    .subscription h3 {
+      margin: 0;
+      font-size: 20px;
+      letter-spacing: -.035em;
+    }
 
-.secret-input:focus {
-  border-color: #6cff91;
-}
+    .subscription-mark {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      color: var(--purple-bright);
+      background: rgba(166,107,234,.13);
+      font-size: 17px;
+    }
 
-.secret-message {
-  display: none;
-  text-align: center;
-  font-size: 13px;
-  margin-top: 12px;
-  line-height: 1.5;
-}
+    .subscription p {
+      margin: 12px 0 22px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
 
-.secret-message.error {
-  display: block;
-  color: #ff7777;
-}
+    .copy-button {
+      width: 100%;
+      margin-top: auto;
+      min-height: 43px;
+      font-size: 13px;
+    }
 
-.secret-message.success {
-  display: block;
-  color: #6cff91;
-}
+    .copy-button.copied {
+      color: var(--green);
+      border-color: rgba(131,224,161,.3);
+      background: rgba(131,224,161,.08);
+    }
 
-.secret-open {
-  display: none;
-}
+    .status-panel {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
 
-.secret-open.visible {
-  display: block;
-}
+    .status-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
 
-.error {
-  text-align: center;
-  color: #ff7777;
-  padding: 20px;
-}
+    .status-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 750;
+    }
 
-/* CLOUDFLARE WARP STATUS */
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 11px;
+      border-radius: 999px;
+      color: var(--muted);
+      background: var(--surface-2);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .04em;
+    }
 
-.warp-status {
-  background: #102417;
-  color: #FF2400;
-  border-radius: 12px;
-  padding: 14px;
-  text-align: center;
-  font-size: 14px;
-  font-weight: bold;
-  margin-top: 10px;
-}
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #85808d;
+    }
 
-</style>
+    .status-pill.online { color: var(--green); }
+    .status-pill.online .status-dot { background: var(--green); box-shadow: 0 0 12px rgba(131,224,161,.55); }
+    .status-pill.offline { color: var(--red); }
+    .status-pill.offline .status-dot { background: var(--red); }
+
+    .status-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 17px;
+    }
+
+    .stat {
+      padding: 15px;
+      border-radius: 15px;
+      background: var(--surface-2);
+    }
+
+    .stat-label { color: var(--muted); font-size: 11px; }
+    .stat-value { margin-top: 6px; font-size: 25px; font-weight: 800; letter-spacing: -.04em; }
+
+    .sources {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .source-item {
+      padding: 13px 14px;
+      border: 1px solid rgba(190,145,255,.10);
+      border-radius: 14px;
+      background: rgba(255,255,255,.018);
+    }
+
+    .source-name { font-size: 12px; font-weight: 750; }
+    .source-detail { margin-top: 6px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+    .source-good { color: var(--green); }
+    .source-bad { color: var(--red); }
+
+    .updated {
+      margin: 14px 0 0;
+      color: #81788c;
+      font-size: 11px;
+      text-align: right;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 45px;
+      padding: 22px 2px 0;
+      border-top: 1px solid rgba(190,145,255,.12);
+    }
+
+    .footer-brand { font-size: 14px; font-weight: 750; }
+    .footer-tagline { margin-top: 5px; color: var(--muted); font-size: 11px; }
+    .footer-link { color: var(--purple-bright); font-size: 12px; font-weight: 700; text-decoration: none; }
+    .footer-link:hover { text-decoration: underline; }
+    .copyright { width: 100%; color: #71697b; font-size: 11px; }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      z-index: 10;
+      transform: translate(-50%, 15px);
+      padding: 11px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--text);
+      background: #211a2b;
+      box-shadow: 0 12px 35px rgba(0,0,0,.4);
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease;
+    }
+
+    .toast.visible { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (max-width: 600px) {
+      body { padding: 20px 13px 28px; }
+      .topbar { margin-bottom: 27px; }
+      .brand { gap: 6px; }
+      .hero { border-radius: 23px; }
+      .hero::after { right: 12px; top: 20px; transform: none; font-size: 72px; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .button { width: 100%; }
+      .section { margin-top: 40px; }
+      .subscription-grid { grid-template-columns: 1fr; gap: 11px; }
+      .subscription { min-height: 164px; padding: 20px; }
+      .sources { grid-template-columns: 1fr; }
+      .status-panel { padding: 17px; }
+      .footer { margin-top: 35px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
-
 <body>
-
-<div class="container">
-<div class="card">
-
-<!-- HEADER -->
-
-<div class="header">
-<h1>☕ ChaiVPN By Edicoral</h1>
-
-<div class="subtitle" id="description">
-Загрузка...
-</div>
-</div>
-
-<!-- STATUS -->
-
-<div id="status" class="status">
-Проверка состояния...
-</div>
-
-<!-- TOTAL -->
-
-<div class="total">
-<div class="total-label">ВСЕГО КОНФИГОВ</div>
-<div class="total-value" id="total">—</div>
-</div>
-
-<!-- BLACK -->
-
-<div class="group">
-<div class="group-title">⚫ BLACK</div>
-
-<div class="source">
-<div class="source-title">Источник 1</div>
-<div class="source-info" id="black-source1">Загрузка...</div>
-</div>
-
-<div class="source">
-<div class="source-title">Источник 2</div>
-<div class="source-info" id="black-source2">Загрузка...</div>
-</div>
-
-<button class="button" onclick="copyKey('black', this)">
-☕ Скопировать Ключ
-</button>
-</div>
-
-<!-- WHITE-LIST -->
-
-<div class="group">
-<div class="group-title">⚪ WHITE</div>
-
-<div class="source">
-<div class="source-title">Источник 1</div>
-<div class="source-info" id="white-source1">Загрузка...</div>
-</div>
-
-<div class="source">
-<div class="source-title">Источник 2</div>
-<div class="source-info" id="white-source2">Загрузка...</div>
-</div>
-
-<button class="button" onclick="copyKey('white', this)">
-☕ Скопировать Ключ
-</button>
-</div>
-
-<!-- EXTRA-WHITE -->
-
-<div class="group">
-<div class="group-title">🔴 Extra</div>
-
-<div class="source">
-<div class="source-title">Источник 1</div>
-<div class="source-info" id="extra-white-source1">Загрузка...</div>
-</div>
-
-<div class="source">
-<div class="source-title">Источник 2</div>
-<div class="source-info" id="extra-white-source2">Загрузка...</div>
-</div>
-
-<div class="warning">
-⚠️ ВНИМАНИЕ! В EXTRA ОЧЕНЬ МНОГО КОНФИГОВ.<br>
-БУДЬТЕ ОСТОРОЖНЫ ПРИ ИСПОЛЬЗОВАНИИ.
-</div>
-
-<button class="button" onclick="copyKey('extra-white', this)">
-☕ Скопировать Ключ
-</button>
-</div>
-
-<!-- CLOUDFLARE WARP -->
-
-<div class="group">
-<div class="group-title">☁️ CLOUDFLARE WARP</div>
-
-<div class="warp-status">
-🔴 Генератор Умер!
-</div>
-
-<div class="warning">
-⚠️ ВНИМАНИЕ! Читайте инструкцию на сайте генератора!<br>
-Клиенты: AmneziaVPN, AmneziaWG.<br>
-</div>
-
-<a
-  class="button"
-  href="https://awgconfig.com/"
-  target="_blank"
-  rel="noopener noreferrer"
->
-☁️ ОТКРЫТЬ Генератор WARP
-</a>
-</div>
-
-<!-- FOOTER -->
-
-<div
-  class="footer"
-  id="updated"
-  role="button"
-  tabindex="0"
-  aria-expanded="false"
-  title="Нажмите, чтобы открыть секретный раздел"
->
-Последняя проверка: —
-</div>
-
-<!-- SECRET -->
-
-<div class="secret-panel" id="secret-panel">
-
-  <div class="secret-title">🔐 Secret Access</div>
-
-  <div class="secret-description">
-    Введите код доступа, чтобы открыть секретный раздел.
-  </div>
-
-  <form id="secret-form">
-    <input
-      class="secret-input"
-      id="secret-password"
-      type="password"
-      placeholder="Введите код доступа"
-      autocomplete="off"
-      inputmode="numeric"
-      aria-label="Код доступа"
-      required
-    >
-
-    <button class="button" type="submit">
-      Проверить код
-    </button>
-  </form>
-
-  <div
-    class="secret-message"
-    id="secret-message"
-    role="status"
-    aria-live="polite"
-  ></div>
-
-  <button
-    class="button secret-open"
-    id="secret-open"
-    type="button"
-  >
-    🔐 Open Secret
-  </button>
-
-</div>
-
-</div>
-</div>
-
-<script>
-/* SECRET SETTINGS */
-
-// Код доступа к скрытому разделу
-const SECRET_PASSWORD = "5151";
-
-// ВСТАВЬ СВОЮ ССЫЛКУ ВМЕСТО ЭТОГО АДРЕСА
-const SECRET_URL = "Временно не работает";
-
-const updatedElement = document.getElementById("updated");
-const secretPanel = document.getElementById("secret-panel");
-const secretForm = document.getElementById("secret-form");
-const secretPassword = document.getElementById("secret-password");
-const secretMessage = document.getElementById("secret-message");
-const secretOpen = document.getElementById("secret-open");
-
-function toggleSecretPanel() {
-  const isVisible = secretPanel.classList.toggle("visible");
-
-  updatedElement.setAttribute("aria-expanded", String(isVisible));
-
-  if (isVisible) {
-    secretPassword.focus();
-  } else {
-    secretPassword.value = "";
-    secretMessage.className = "secret-message";
-    secretMessage.textContent = "";
-    secretOpen.classList.remove("visible");
-  }
-}
-
-updatedElement.addEventListener("click", toggleSecretPanel);
-
-updatedElement.addEventListener("keydown", function(event) {
-  if (event.key === "Enter" || event.key === " ") {
-    event.preventDefault();
-    toggleSecretPanel();
-  }
-});
-
-secretForm.addEventListener("submit", function(event) {
-  event.preventDefault();
-
-  const enteredPassword = secretPassword.value;
-
-  if (enteredPassword === SECRET_PASSWORD) {
-    secretMessage.className = "secret-message success";
-    secretMessage.textContent = "✅ Код верный. Доступ разрешён.";
-
-    secretOpen.classList.add("visible");
-    secretPassword.value = "";
-  } else {
-    secretMessage.className = "secret-message error";
-    secretMessage.textContent = "❌ Неверный код. Попробуйте ещё раз.";
-
-    secretOpen.classList.remove("visible");
-    secretPassword.value = "";
-    secretPassword.focus();
-  }
-});
-
-secretOpen.addEventListener("click", function() {
-  if (
-    SECRET_URL === "PASTE_YOUR_SECRET_LINK_HERE" ||
-    !/^https?:\/\//i.test(SECRET_URL)
-  ) {
-    secretMessage.className = "secret-message error";
-    secretMessage.textContent =
-      "⚠️ Если ты увидел данное сообщение то, секретный ключ временно не работает!";
-    return;
-  }
-
-  window.open(SECRET_URL, "_blank", "noopener,noreferrer");
-});
-
-/* COPY SUBSCRIPTION LINKS */
-
-// Ссылки GitHub Raw
-const subscriptionLinks = {
-  black: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-black.txt",
-
-  white: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-white.txt",
-
-  "extra-white": "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-extra-white.txt"
-};
-
-async function copyKey(type, button) {
-  const originalText = button.textContent;
-  const url = subscriptionLinks[type];
-
-  if (!url) {
-    button.textContent = "❌ Ссылка не найдена";
-    return;
-  }
-
-  try {
-    await navigator.clipboard.writeText(url);
-    button.textContent = "✅ Ссылка скопирована!";
-  } catch (error) {
-    console.error("Ошибка копирования:", error);
-    button.textContent = "❌ Ошибка копирования";
-  }
-
-  setTimeout(() => {
-    button.textContent = originalText;
-  }, 2500);
-}
-
-/* STATUS */
-
-async function loadStatus() {
-  try {
-    const response = await fetch(
-      "status.json?cache=" + Date.now()
-    );
-
-    if (!response.ok) {
-      throw new Error("status.json unavailable");
+  <main class="page">
+    <header class="topbar">
+      <div class="brand" aria-label="ChaiVPN by Edicoral">
+        <span class="brand-name">☕ ChaiVPN</span>
+        <span class="brand-by">by Edicoral</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">ChaiVPN</p>
+        <h1>Твой чай.<span>Твой VPN.</span></h1>
+        <p class="hero-description">
+          Подписки и конфигурации ChaiVPN — всё необходимое для подключения в одном месте.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#subscriptions">Подписки <span aria-hidden="true">&nbsp;→</span></a>
+          <a class="button" href="https://github.com/OlenniyPenis/ChaiVPN" target="_blank" rel="noopener noreferrer">
+            О проекте <span aria-hidden="true">&nbsp;↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="subscriptions">
+      <div class="section-heading">
+        <div>
+          <h2>Подписки</h2>
+          <p>Выбери подходящий вариант подключения</p>
+        </div>
+      </div>
+
+      <div class="subscription-grid">
+        <article class="subscription">
+          <div class="subscription-top">
+            <h3>BLACK</h3>
+            <span class="subscription-mark" aria-hidden="true">●</span>
+          </div>
+          <p>Подписка ChaiVPN</p>
+          <button class="button copy-button" type="button" data-subscription="black">Скопировать ссылку</button>
+        </article>
+
+        <article class="subscription">
+          <div class="subscription-top">
+            <h3>WHITE</h3>
+            <span class="subscription-mark" aria-hidden="true">○</span>
+          </div>
+          <p>Подписка ChaiVPN</p>
+          <button class="button copy-button" type="button" data-subscription="white">Скопировать ссылку</button>
+        </article>
+
+        <article class="subscription">
+          <div class="subscription-top">
+            <h3>EXTRA</h3>
+            <span class="subscription-mark" aria-hidden="true">✦</span>
+          </div>
+          <p>Подписка ChaiVPN</p>
+          <button class="button copy-button" type="button" data-subscription="extra">Скопировать ссылку</button>
+        </article>
+
+        <article class="subscription pulse">
+          <div class="subscription-top">
+            <h3>PULSE</h3>
+            <span class="subscription-mark" aria-hidden="true">☕</span>
+          </div>
+          <p>Объединённая подписка</p>
+          <button class="button copy-button" type="button" data-subscription="pulse">Скопировать ссылку</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="status-section">
+      <div class="section-heading">
+        <div>
+          <h2>Состояние проекта</h2>
+          <p>Информация об источниках конфигураций</p>
+        </div>
+      </div>
+
+      <div class="status-panel">
+        <div class="status-top">
+          <h3 class="status-title">Мониторинг источников</h3>
+          <div class="status-pill" id="status-pill">
+            <span class="status-dot"></span>
+            <span id="status-text">Проверка состояния</span>
+          </div>
+        </div>
+
+        <div class="status-stats">
+          <div class="stat">
+            <div class="stat-label">ВСЕГО КОНФИГУРАЦИЙ</div>
+            <div class="stat-value" id="total">—</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">ПОСЛЕДНЯЯ ПРОВЕРКА</div>
+            <div class="stat-value" id="last-check" style="font-size:17px">—</div>
+          </div>
+        </div>
+
+        <div class="sources" id="sources">
+          <div class="source-item"><div class="source-name">BLACK · Источник 1</div><div class="source-detail">Загрузка...</div></div>
+          <div class="source-item"><div class="source-name">BLACK · Источник 2</div><div class="source-detail">Загрузка...</div></div>
+          <div class="source-item"><div class="source-name">WHITE · Источник 1</div><div class="source-detail">Загрузка...</div></div>
+          <div class="source-item"><div class="source-name">WHITE · Источник 2</div><div class="source-detail">Загрузка...</div></div>
+          <div class="source-item"><div class="source-name">EXTRA · Источник 1</div><div class="source-detail">Загрузка...</div></div>
+          <div class="source-item"><div class="source-name">EXTRA · Источник 2</div><div class="source-detail">Загрузка...</div></div>
+        </div>
+
+        <p class="updated" id="updated">Данные обновляются автоматически</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <div class="footer-brand">☕ ChaiVPN by Edicoral</div>
+        <div class="footer-tagline">Твой чай. Твой VPN.</div>
+      </div>
+      <a class="footer-link" href="https://github.com/OlenniyPenis/ChaiVPN" target="_blank" rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+      <div class="copyright">© <span id="year"></span> ChaiVPN. Все права защищены.</div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Ссылки на подписки. Для EXTRA используется прежний файл sub-extra-white.txt.
+    const subscriptionLinks = {
+      black: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-black.txt",
+      white: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-white.txt",
+      extra: "https://raw.githubusercontent.com/OlenniyPenis/ChaiVPN/refs/heads/main/sub-extra-white.txt",
+      pulse: "https://pulse.edicoralvpn.workers.dev"
+    };
+
+    const toast = document.getElementById("toast");
+    let toastTimer;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("visible"), 2300);
     }
 
-    const data = await response.json();
+    async function copySubscription(type, button) {
+      const url = subscriptionLinks[type];
+      if (!url) {
+        showToast("Ссылка не найдена");
+        return;
+      }
 
-    document.getElementById("description").textContent =
-      data.description || "";
+      try {
+        await navigator.clipboard.writeText(url);
+        button.classList.add("copied");
+        button.textContent = "Ссылка скопирована ✓";
+        showToast("Ссылка скопирована");
+      } catch (error) {
+        // Резервный способ для браузеров без Clipboard API.
+        try {
+          const field = document.createElement("textarea");
+          field.value = url;
+          field.setAttribute("readonly", "");
+          field.style.position = "fixed";
+          field.style.opacity = "0";
+          document.body.appendChild(field);
+          field.select();
+          const copied = document.execCommand("copy");
+          field.remove();
 
-    document.getElementById("total").textContent =
-      data.configs ?? "—";
+          if (!copied) throw new Error("Clipboard unavailable");
 
-    const status = document.getElementById("status");
+          button.classList.add("copied");
+          button.textContent = "Ссылка скопирована ✓";
+          showToast("Ссылка скопирована");
+        } catch (fallbackError) {
+          showToast("Не удалось скопировать ссылку");
+          console.error(fallbackError);
+        }
+      }
 
-    if (data.maintenance) {
-      status.className = "status offline";
-      status.textContent = "🔴 ТЕХНИЧЕСКИЕ РАБОТЫ";
-    } else if (data.online) {
-      status.className = "status online";
-      status.textContent = "🟢 СИСТЕМА РАБОТАЕТ";
-    } else {
-      status.className = "status offline";
-      status.textContent = "🔴 ЕСТЬ ПРОБЛЕМЫ";
+      setTimeout(() => {
+        button.classList.remove("copied");
+        button.textContent = "Скопировать ссылку";
+      }, 2400);
     }
 
-    renderSource("black-source1", data.black?.source1);
-    renderSource("black-source2", data.black?.source2);
+    document.querySelectorAll("[data-subscription]").forEach(button => {
+      button.addEventListener("click", () => copySubscription(button.dataset.subscription, button));
+    });
 
-    renderSource("white-source1", data.whitelist?.source1);
-    renderSource("white-source2", data.whitelist?.source2);
+    function renderSource(name, source) {
+      const wrapper = document.createElement("div");
+      wrapper.className = "source-item";
 
-    renderSource("extra-white-source1", data.extra_white?.source1);
-    renderSource("extra-white-source2", data.extra_white?.source2);
+      const title = document.createElement("div");
+      title.className = "source-name";
+      title.textContent = name;
 
-    updatedElement.textContent =
-      "Последняя проверка: " + (data.updated || "—");
+      const detail = document.createElement("div");
+      detail.className = "source-detail";
 
-  } catch (error) {
-    const status = document.getElementById("status");
+      if (!source) {
+        detail.textContent = "Нет данных";
+        detail.classList.add("source-bad");
+      } else {
+        const online = source.online === true;
+        const status = document.createElement("span");
+        status.className = online ? "source-good" : "source-bad";
+        status.textContent = online ? "● Источник работает" : "● Источник недоступен";
 
-    status.className = "status offline";
-    status.textContent = "🔴 НЕ УДАЛОСЬ ПОЛУЧИТЬ СТАТУС";
+        detail.appendChild(status);
+        detail.appendChild(document.createElement("br"));
+        detail.appendChild(document.createTextNode("Конфигов: " + (source.configs ?? "—")));
+        detail.appendChild(document.createElement("br"));
+        detail.appendChild(document.createTextNode("Обновление: " + (source.updated || "—")));
+      }
 
-    console.error(error);
-  }
-}
+      wrapper.append(title, detail);
+      return wrapper;
+    }
 
-function renderSource(elementId, source) {
-  const element = document.getElementById(elementId);
+    async function loadStatus() {
+      const pill = document.getElementById("status-pill");
+      const statusText = document.getElementById("status-text");
+      const sources = document.getElementById("sources");
 
-  if (!source) {
-    element.textContent = "🔴 Нет данных";
-    return;
-  }
+      try {
+        const response = await fetch("status.json?cache=" + Date.now(), { cache: "no-store" });
+        if (!response.ok) throw new Error("status.json unavailable");
 
-  const status = source.online === true
-    ? "🟢 Источник работает"
-    : "🔴 Источник недоступен";
+        const data = await response.json();
 
-  const configs = source.configs ?? "—";
-  const updated = source.updated || "—";
-  const checked = source.checked || "—";
+        document.getElementById("total").textContent = data.configs ?? "—";
+        document.getElementById("last-check").textContent = data.updated || "—";
 
-  element.innerHTML =
-    status +
-    "<br>" +
-    "📦 Конфигов: " + configs +
-    "<br>" +
-    "🕐 Обновление: " + updated +
-    "<br>" +
-    "🔎 Проверено: " + checked;
-}
+        pill.classList.remove("online", "offline");
 
-loadStatus();
+        if (data.maintenance) {
+          pill.classList.add("offline");
+          statusText.textContent = "ТЕХНИЧЕСКИЕ РАБОТЫ";
+        } else if (data.online) {
+          pill.classList.add("online");
+          statusText.textContent = "СИСТЕМА РАБОТАЕТ";
+        } else {
+          pill.classList.add("offline");
+          statusText.textContent = "ЕСТЬ ПРОБЛЕМЫ";
+        }
 
-setInterval(loadStatus, 60000);
-</script>
+        sources.replaceChildren(
+          renderSource("BLACK · Источник 1", data.black?.source1),
+          renderSource("BLACK · Источник 2", data.black?.source2),
+          renderSource("WHITE · Источник 1", data.whitelist?.source1),
+          renderSource("WHITE · Источник 2", data.whitelist?.source2),
+          renderSource("EXTRA · Источник 1", data.extra_white?.source1),
+          renderSource("EXTRA · Источник 2", data.extra_white?.source2)
+        );
 
+        document.getElementById("updated").textContent =
+          "Последняя проверка: " + (data.updated || "—");
+      } catch (error) {
+        pill.classList.remove("online");
+        pill.classList.add("offline");
+        statusText.textContent = "СТАТУС НЕДОСТУПЕН";
+        document.getElementById("total").textContent = "—";
+        document.getElementById("last-check").textContent = "—";
+        document.getElementById("updated").textContent = "Не удалось загрузить status.json";
+        console.error("Ошибка загрузки статуса:", error);
+      }
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    loadStatus();
+    setInterval(loadStatus, 60000);
+  </script>
 </body>
 </html>

@@ -52,7 +52,7 @@ The project maintainer reserves the right to accept, request changes to, or reje
 Submitting a Pull Request does not guarantee that the proposed changes will be included in the original project.
 
 ## License
-
+ 
 By contributing to ChaiVPN, you agree that your contributions will be distributed under the project's Apache License 2.0.
 
 Please see the [LICENSE](LICENSE) file for details.

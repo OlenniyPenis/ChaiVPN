@@ -1,3 +1,4 @@
+[🇷🇺 Русский](README.md) | [🇬🇧 English](README.en.md)
 
 # ☕ ChaiVPN by Edicoral
 

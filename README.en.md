@@ -2,6 +2,8 @@
 # ☕ ChaiVPN by Edicoral
 
 **Your tea. Your VPN.**
+[
+🇷🇺 Русский](README.md) | [🇬🇧 English](README.en.md)
 
 ChaiVPN is an independent project that brings together VPN configurations from various sources into convenient subscription groups with automatic updates.
 

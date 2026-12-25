@@ -1,5 +1,5 @@
 {
-  "online": false,
+  "online": true,
   "maintenance": false,
   "title": "ChaiVPN by Edicoral",
   "description": "ЧАЙ СНОВА ЗАВАРЕН! Новый этап начинается!",
@@ -10,16 +10,16 @@
       "title": "PizdukVPN ❄️",
       "configs": 71,
       "updated": "",
-      "checked": "2026-12-25T07:09:44Z",
+      "checked": "2026-12-25T07:18:41Z",
       "sha256": "c7414cbba6fa18bfee0dd737104a0017880e6140eb7796949a418c44a727b329"
     },
     "source2": {
-      "online": false,
+      "online": true,
       "title": "HiddifyCode Premium 🌐",
       "configs": 11,
       "updated": "",
-      "checked": "2026-12-25T07:09:44Z",
-      "sha256": "acb12e3fce424fa046ba567eb2543857b8c94bf94298cc137b9e27929c06c6b3"
+      "checked": "2026-12-25T07:18:41Z",
+      "sha256": "5676bac2a91a5b02e6184e3792022379a4f1143c4fb390a597a540e25d973c95"
     }
   },
   "whitelist": {
@@ -28,7 +28,7 @@
       "title": "PizdukVPN БС🏳🎄",
       "configs": 39,
       "updated": "—",
-      "checked": "2026-12-25T07:09:44Z",
+      "checked": "2026-12-25T07:18:41Z",
       "sha256": "d9b20d17fe1a82c07ba81268f18d55cbdfee125d71432853771c779e403c837a"
     },
     "source2": {
@@ -36,7 +36,7 @@
       "title": "Бункер БС 🤍",
       "configs": 21,
       "updated": "—",
-      "checked": "2026-12-25T07:09:44Z",
+      "checked": "2026-12-25T07:18:42Z",
       "sha256": "e72db08430baa3ccb2210c26d3365f06dd08fb58c17fd046d6b0d2edad719341"
     }
   },
@@ -46,7 +46,7 @@
       "title": "bypass-all t.me/rjsxrd",
       "configs": 1870,
       "updated": "09:33 25/12/2026",
-      "checked": "2026-12-25T07:09:44Z",
+      "checked": "2026-12-25T07:18:42Z",
       "sha256": "de2bbb145d8bfa6305af79fe8265704fdd5d62362699381a11fc46837a64ebd9"
     },
     "source2": {
@@ -54,9 +54,9 @@
       "title": "Europe VPN",
       "configs": 4246,
       "updated": "",
-      "checked": "2026-12-25T07:09:45Z",
+      "checked": "2026-12-25T07:18:42Z",
       "sha256": "2acc1dc0438c55c2598aeecd532edf8cc25d8d2fcd105d51e271cacb8e1553b9"
     }
   },
-  "updated": "2026-12-25T07:09:45Z"
+  "updated": "2026-12-25T07:18:42Z"
 }
